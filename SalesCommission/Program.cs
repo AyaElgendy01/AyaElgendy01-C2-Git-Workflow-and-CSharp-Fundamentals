@@ -91,3 +91,8 @@ if (isValid)
     Console.WriteLine($"Commission Deduction   : {commissionDeduction:N2} EGP");
     Console.WriteLine($"Final Commission       : {finalCommission:N2} EGP");
     Console.WriteLine("==================================================");
+}
+else
+{
+    Console.WriteLine(errorMessage);
+}
