@@ -91,28 +91,5 @@ if (isValid)
     finalCompensation = basicSalary + finalCommission + performanceBonus;
 
     Console.WriteLine("==================================================");
-    Console.WriteLine("        MONTHLY COMPENSATION REPORT");
-    Console.WriteLine("==================================================");
-    Console.WriteLine($"Employee Name          : {employeeName}");
-    Console.WriteLine($"Basic Salary           : {basicSalary:N2} EGP");
-    Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($"Gross Sales            : {grossSales:N2} EGP");
-    Console.WriteLine($"Returned Products      : {returnedProducts:N2} EGP");
-    Console.WriteLine($"Net Sales              : {netSales:N2} EGP");
-    Console.WriteLine($"Monthly Target         : {monthlyTarget:N2} EGP");
-    Console.WriteLine($"Target Achievement     : {targetAchievement:N2}%");
-    Console.WriteLine($"Return Rate            : {returnRate:N2}%");
-    Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($"Commission Rate        : {commissionRate * 100:0}%");
-    Console.WriteLine($"Original Commission    : {originalCommission:N2} EGP");
-    Console.WriteLine($"Commission Deduction   : {commissionDeduction:N2} EGP");
-    Console.WriteLine($"Final Commission       : {finalCommission:N2} EGP");
-    Console.WriteLine($"Performance Bonus      : {performanceBonus:N2} EGP");
-    Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($"Final Compensation     : {finalCompensation:N2} EGP");
-    Console.WriteLine("==================================================");
-}
-else
-{
-    Console.WriteLine(errorMessage);
-}
+
+    Console.WriteLine("        MONTHLY SALES COMPENSATION REPORT");
