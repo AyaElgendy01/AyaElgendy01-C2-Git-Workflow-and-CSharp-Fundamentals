@@ -45,7 +45,15 @@ if (isValid)
 {
     netSales = grossSales - returnedProducts;
     targetAchievement = netSales / monthlyTarget * 100;
-    returnRate = returnedProducts / grossSales * 100;
+
+    if (grossSales == 0)
+    {
+        returnRate = 0m;
+    }
+    else
+    {
+        returnRate = returnedProducts / grossSales * 100;
+    }
 
     if (targetAchievement < 50)
     {
