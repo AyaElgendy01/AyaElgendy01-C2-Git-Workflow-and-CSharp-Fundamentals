@@ -1,2 +1,8 @@
-# AyaElgendy01-C2-Git-Workflow-and-CSharp-Fundamentals
-Assignment repo for assignment/1-16 ([C2] Git Workflow and CSharp Fundamentals)
+# SalesCommission
+
+Retail Sales Commission System — calculates net sales, commission, bonus and final compensation for a retail employee.
+
+## How to run
+
+```bash
+dotnet run --project SalesCommission
