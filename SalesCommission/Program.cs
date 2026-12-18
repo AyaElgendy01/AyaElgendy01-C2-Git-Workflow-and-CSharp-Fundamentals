@@ -35,13 +35,17 @@ else if (monthlyTarget <= 0)
 
 decimal netSales = 0m;
 decimal targetAchievement = 0m;
+decimal returnRate = 0m;
 decimal commissionRate = 0m;
 decimal originalCommission = 0m;
+decimal commissionDeduction = 0m;
+decimal finalCommission = 0m;
 
 if (isValid)
 {
     netSales = grossSales - returnedProducts;
     targetAchievement = netSales / monthlyTarget * 100;
+    returnRate = returnedProducts / grossSales * 100;
 
     if (targetAchievement < 50)
     {
@@ -62,11 +66,21 @@ if (isValid)
 
     originalCommission = netSales * commissionRate;
 
+    if (returnRate > 10)
+    {
+        commissionDeduction = originalCommission * 0.50m;
+    }
+
+    finalCommission = originalCommission - commissionDeduction;
+
     Console.WriteLine($"Employee Name: {employeeName}");
     Console.WriteLine($"Net Sales: {netSales:N0} EGP");
     Console.WriteLine($"Target Achievement: {targetAchievement:N2}%");
+    Console.WriteLine($"Return Rate: {returnRate:N2}%");
     Console.WriteLine($"Commission Rate: {commissionRate * 100:0}%");
     Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
+    Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
+    Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
 }
 else
 {
