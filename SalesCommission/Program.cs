@@ -1,9 +1,11 @@
-﻿string employeeName = "Mona Adel";
+﻿// ========== Employee Data ==========
+string employeeName = "Mona Adel";
 decimal basicSalary = 8000m;
 decimal grossSales = 210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
+// ========== Validation ==========
 bool isValid = true;
 string errorMessage = "";
 
@@ -33,21 +35,19 @@ else if (monthlyTarget <= 0)
     errorMessage = "Error: Monthly target must be greater than zero.";
 }
 
-decimal netSales = 0m;
-decimal targetAchievement = 0m;
-decimal returnRate = 0m;
-decimal commissionRate = 0m;
-decimal originalCommission = 0m;
-decimal commissionDeduction = 0m;
-decimal finalCommission = 0m;
-decimal performanceBonus = 0m;
-decimal finalCompensation = 0m;
-string performanceStatus = "";
-
+// ========== Calculations ==========
 if (isValid)
 {
-    netSales = grossSales - returnedProducts;
-    targetAchievement = netSales / monthlyTarget * 100;
+    decimal netSales = grossSales - returnedProducts;
+    decimal targetAchievement = netSales / monthlyTarget * 100;
+    decimal returnRate;
+    decimal commissionRate;
+    decimal originalCommission;
+    decimal commissionDeduction = 0m;
+    decimal finalCommission;
+    decimal performanceBonus = 0m;
+    decimal finalCompensation;
+    string performanceStatus;
 
     if (grossSales == 0)
     {
@@ -108,6 +108,7 @@ if (isValid)
         performanceStatus = "Needs Improvement";
     }
 
+    // ========== Report ==========
     Console.WriteLine("==================================================");
     Console.WriteLine("        MONTHLY SALES COMPENSATION REPORT");
     Console.WriteLine("==================================================");
