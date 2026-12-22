@@ -5,4 +5,7 @@ Retail Sales Commission System — calculates net sales, commission, bonus and f
 ## How to run
 
 ```bash
+
 dotnet run --project SalesCommission
+
+```
